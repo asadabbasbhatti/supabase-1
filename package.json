@@ -1,0 +1,21 @@
+{
+  "name": "reactjssupabaseconnect",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.51.0",
+    "create-next-app": "^15.4.1",
+    "next": "^15.4.1",
+    "npx": "^10.2.2",
+    "vue": "^3.5.17"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.0"
+  }
+}
